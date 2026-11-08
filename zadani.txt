@@ -1,0 +1,16 @@
+Máme data reprezentující fiktivní eshopy na Zboží.cz, ty jsou v datech reprezentovány pomocí jejich ID.
+Kolegové z obchodního oddělení potřebují roztřídit eshopy, které trpí nějakou z následujících potíží, aby je mohli kontaktovat a jejich potíže řešit. 
+
+Potíže:
+* eshopy, které mají recenze, ale neodpovídají na ně
+* eshopy, které nemají aktivní nastavení dopravy nebo výdejních míst
+* eshopy, které mají nabídky bez dostupnosti
+* eshopy, které mají nezakategorizované nabídky
+
+
+Ve výběru kolegové nechtějí mít eshopy s dluhem, protože ty si řeší jinou cestou. 
+Výstup od vás by chtěli v nějakém formátu, se kterým můžou dále pracovat. Protože eshopů asi nebude úplně málo, chtěli by si seznam nějak prioritizovat. 
+
+Zároveň by data kolegové potřebovali nějak graficky znázornit, aby si mohli stav ukázat na prezentaci.
+
+Úlohu prosím vyřešte v Pythonu, kromě srozumitelných výstupů pro kolegy z obchodního oddělení nás bude zajímat i zdrojový kód. 
