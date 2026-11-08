@@ -4,7 +4,7 @@ import pandas as pd
 with open("./data_dluhy.json", "r") as file:
     reader = json.load(file)
 
-status = reader["status"]
+
 dict = reader["shops"]
 
 nodept_id = []
@@ -15,6 +15,7 @@ for i in dict:
 
 print(nodept_id)
 
+#separeting dept e-shops from non-dept e-shops and creating new csv files for further analysis
 data_availability = pd.read_csv("./data_nabidky.csv.txt", sep=";")
 df_availability = pd.DataFrame(data_availability)
 clear_availability = df_availability[~df_availability["shop_id"].isin(nodept_id)].copy()
